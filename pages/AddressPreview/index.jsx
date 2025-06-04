@@ -4,7 +4,7 @@ import useFormat from "@/hooks/useFormat";
 import React from "react";
 import { Button, Card, Form, Spinner } from "react-bootstrap";
 
-const index = ({ styles }) => {
+const index = () => {
   const {
     addressInputRef,
     handleSubmitClick,
@@ -15,9 +15,9 @@ const index = ({ styles }) => {
   } = useFormat();
 
   return (
-    <div className={styles.addressLayout}>
-      <LoaderOverlay isSubmitted={isSubmitted} styles={styles} />
-      <div className={`${styles.addressInput} p-4`}>
+    <div className="addressLayout">
+      <LoaderOverlay isSubmitted={isSubmitted} />
+      <div className={`addressInput p-4`}>
         <Card className="w-100">
           <Card.Header>Address Formatter</Card.Header>
           <Card.Body>
@@ -56,7 +56,7 @@ const index = ({ styles }) => {
           </Card.Body>
         </Card>
       </div>
-      <AddressJson jsonData={jsonData} styles={styles} />
+      <AddressJson jsonData={jsonData} />
     </div>
   );
 };

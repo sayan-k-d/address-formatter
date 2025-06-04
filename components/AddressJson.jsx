@@ -1,6 +1,6 @@
 import React from "react";
 
-const AddressJson = ({ jsonData, styles }) => {
+const AddressJson = ({ jsonData }) => {
   function toStructuredLabel(str) {
     return str
       .replace(/_/g, " ") // Replace underscores with spaces
@@ -35,7 +35,7 @@ const AddressJson = ({ jsonData, styles }) => {
 
   return (
     <div className="d-flex flex-column gap-2 h-100 w-100 justify-content-center align-items-center p-4">
-      <div className={`${styles.dataContainer}`}>
+      <div className={`dataContainer`}>
         <h2 className="mb-4 text-center" style={{ fontSize: "1.3rem" }}>
           Extracted Data
         </h2>
